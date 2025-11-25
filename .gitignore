@@ -1,0 +1,9 @@
+# Ignore the guide files (do not upload)
+guide_gitcode.md
+guide_github.md
+
+# Ignore large PDF files exceeding GitHub's 100MB limit
+FreeCAD学习指南v2.0.pdf
+简明微积分.pdf
+
+# You can add other ignores below if desired
